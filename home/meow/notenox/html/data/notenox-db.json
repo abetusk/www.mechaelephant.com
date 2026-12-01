@@ -757,6 +757,20 @@
     "note": "Vegan Braanz Taco Truck: you own a vegain brain taco truck that serves vegan braanz (a vegan replacement for brains) to the horde of zombies. You have to manuver the truck though the horde of zombies, which are attacked to food and noise. The truck makes a chiming noise when it has ingrediants to serve. You collect ingredients from the mini-marts and shopping centers littered in the post apacolyptic landscape to supply the truck. The truck can run over zombies at a point cost. Zombies are maybe put into cages at the end of the truck so they can be converted back to human at the base camp. Idea is to combine some aspects of unrailed and overcooked. Maybe different zombies require different recipes.",
     "link": []
   },
+  "0c55ad4a-035a-b301-87e2-d9af07d08bd5": {
+    "id": "0c55ad4a-035a-b301-87e2-d9af07d08bd5",
+    "timestamp": 1796142838.302,
+    "keyword": [
+      "title:sound",
+      "sound",
+      "gamedev"
+    ],
+    "extra": [],
+    "note": "Plink fx",
+    "link": [
+      "https://github.com/maximilianfeix/plinkfx"
+    ]
+  },
   "0d0315fe-51e4-7b2e-9855-7c0b7f397dc6": {
     "id": "0d0315fe-51e4-7b2e-9855-7c0b7f397dc6",
     "timestamp": 1774659842.537,
@@ -5348,6 +5362,20 @@
       "https://aman.ai/primers/ai/"
     ]
   },
+  "5a02365f-2875-dd23-ad03-b59748dbd13a": {
+    "id": "5a02365f-2875-dd23-ad03-b59748dbd13a",
+    "timestamp": 1796142804.716,
+    "keyword": [
+      "title:math",
+      "math",
+      "ai"
+    ],
+    "extra": [],
+    "note": "Left to Solve (AI math)",
+    "link": [
+      "https://lefttosolve.com/"
+    ]
+  },
   "5a60c943-b3a8-b5a1-d74a-c418e3a8f9db": {
     "id": "5a60c943-b3a8-b5a1-d74a-c418e3a8f9db",
     "timestamp": 1632255887.832,
@@ -5646,6 +5674,27 @@
     "note": "writing an LLM from scratch blog series",
     "link": [
       "https://www.gilesthomas.com/llm-from-scratch"
+    ]
+  },
+  "5db72a33-efd0-fb2c-1828-50d99745d625": {
+    "id": "5db72a33-efd0-fb2c-1828-50d99745d625",
+    "timestamp": 1796142320.201,
+    "keyword": [
+      "title:music",
+      "music",
+      "synth",
+      "tutorial",
+      "game",
+      "teach",
+      "pad"
+    ],
+    "extra": [],
+    "note": "synth patch hero",
+    "link": [
+      "https://swarkentin.github.io/synth-patch-hero/#/",
+      "https://github.com/swarkentin/synth-patch-hero",
+      "https://news.ycombinator.com/item?id=50623232",
+      ""
     ]
   },
   "5de40c20-41cf-0f7b-24aa-3b0cb6753e43": {
@@ -9961,6 +10010,20 @@
       "https://diyhpl.us/~bryan/papers2/DNA/"
     ]
   },
+  "a168db1d-a525-f424-ff66-0f55c3c5de9e": {
+    "id": "a168db1d-a525-f424-ff66-0f55c3c5de9e",
+    "timestamp": 1796142857.293,
+    "keyword": [
+      "title:game",
+      "game",
+      "vr"
+    ],
+    "extra": [],
+    "note": "FOSSaber",
+    "link": [
+      "https://github.com/Rolandjg/FOSSaber"
+    ]
+  },
   "a1ea10cc-8c0b-27f9-f5dc-495d65c6de25": {
     "id": "a1ea10cc-8c0b-27f9-f5dc-495d65c6de25",
     "timestamp": 1698158922.441,
@@ -10930,6 +10993,24 @@
       "https://github.com/cvxpy/cvxpy"
     ]
   },
+  "ae5ae7b4-b8dc-07ef-5949-a40bdbc5fdbf": {
+    "id": "ae5ae7b4-b8dc-07ef-5949-a40bdbc5fdbf",
+    "timestamp": 1796142477.945,
+    "keyword": [
+      "title:math",
+      "math",
+      "black sholes",
+      "finance",
+      "stochastic calculus",
+      "calculus",
+      "probability"
+    ],
+    "extra": [],
+    "note": "Deriving Black Sholes",
+    "link": [
+      "https://david.alvarezrosa.com/posts/deriving-black-scholes/"
+    ]
+  },
   "ae5cf247-af4c-20b5-3941-d6a223d3ef15": {
     "id": "ae5cf247-af4c-20b5-3941-d6a223d3ef15",
     "timestamp": 1747318147.58,
@@ -10998,6 +11079,24 @@
     "link": [
       "https://twitter.com/karl_zylinski/status/1716489281865241004",
       "https://web.archive.org/web/20231024125409/https://twitter.com/karl_zylinski/status/1716489281865241004"
+    ]
+  },
+  "af49ea84-1efe-6382-146c-67f713f94b74": {
+    "id": "af49ea84-1efe-6382-146c-67f713f94b74",
+    "timestamp": 1796142446.993,
+    "keyword": [
+      "title:ml",
+      "ml",
+      "machine learning",
+      "tutorial",
+      "toy",
+      "autograd",
+      "ai"
+    ],
+    "extra": [],
+    "note": "autograd from scratch (60 lines of Python)",
+    "link": [
+      "https://farid-alexander.github.io/autograd-from-scratch/"
     ]
   },
   "af99a60f-22c2-a2a2-b047-04d41a309b5d": {
@@ -13478,6 +13577,35 @@
       "https://archive.org/details/variaearchitectu00vred"
     ]
   },
+  "d6e93e84-f6c8-933e-3ca8-89fcceb25b74": {
+    "id": "d6e93e84-f6c8-933e-3ca8-89fcceb25b74",
+    "timestamp": 1796142877.861,
+    "keyword": [
+      "title:book",
+      "book",
+      "reader"
+    ],
+    "extra": [],
+    "note": "ma reader",
+    "link": [
+      "https://github.com/codewiththiha/mareader"
+    ]
+  },
+  "d7259367-882b-40ae-eda4-e03ecebec281": {
+    "id": "d7259367-882b-40ae-eda4-e03ecebec281",
+    "timestamp": 1796142390.434,
+    "keyword": [
+      "title:generative",
+      "generative",
+      "tree"
+    ],
+    "extra": [],
+    "note": "generative trees (slop)",
+    "link": [
+      "https://github.com/casmo/tree.js",
+      ""
+    ]
+  },
   "d72ba903-15cd-f604-303a-73a843bbc825": {
     "id": "d72ba903-15cd-f604-303a-73a843bbc825",
     "timestamp": 1748877776.675,
@@ -14030,6 +14158,21 @@
     "note": "\"Why did we wait so long for the bicycle?\"\n\nI think the main takeaway is that to make it robust enough and light enough for both the frame and the gear train, metal manufacturing had to catch up, which was only really possible at the tail end of the industrial revolution.",
     "link": [
       "https://blog.rootsofprogress.org/why-did-we-wait-so-long-for-the-bicycle"
+    ]
+  },
+  "e013ba07-f04c-d84e-90df-c837c32c7582": {
+    "id": "e013ba07-f04c-d84e-90df-c837c32c7582",
+    "timestamp": 1796142411.474,
+    "keyword": [
+      "title:music",
+      "music",
+      "synth",
+      "wavetable"
+    ],
+    "extra": [],
+    "note": "synth carve toy (wavetable)",
+    "link": [
+      "https://doc.carvetoy.online/"
     ]
   },
   "e02c0886-e01f-6e76-d6b6-cfbfd25ee515": {
