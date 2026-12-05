@@ -13929,6 +13929,19 @@
       "https://news.ycombinator.com/item?id=35580684"
     ]
   },
+  "db9f9d9b-8223-3834-ffb9-abeb79f663f2": {
+    "id": "db9f9d9b-8223-3834-ffb9-abeb79f663f2",
+    "timestamp": 1796333844.807,
+    "keyword": [
+      "title:meager thoughts",
+      "meager thoughts"
+    ],
+    "extra": [],
+    "note": "Every major SV startup that's achieved success in the past 20 years has been by creating a platform. They don't create value directly but own the space where others create and exchange value. Google/search, Facebook/social networking, Airbnb/renting bulletin board, Twitter/social networking, Microsoft/business+consumer platform, Apple/consumer platform, PayPal, Ebay. Arguably NVidia creates value by selling GPUs but even then the ecosystem for their programming environment is locked down.\n\nThey extract value that could be opened to the commons. They make what could be a commons resource into a commodity that they charge for. By the time the commodity can be moved to the commons, the technology is outdated or the commodity is too entrenched, or both. For OSes, the value has remained persistent, so Linux and other FOSS projects could overtake the privatization. Social networking is fickle and has a groundswell of each new generation, which entrenches and doesn't grow fast enough to warrant an alternative (though some do have alternatives that have taken root).\n\nWhen billionaires are accused of being bad actors in order to achieve their wealth, the better question is how much of the commons have they made into a commodity and how much resistance are they erecting to block the value that could be created by making the commodity into a commons.",
+    "link": [
+      ""
+    ]
+  },
   "dbaf289f-3199-f86d-949f-1e4bc41439c6": {
     "id": "dbaf289f-3199-f86d-949f-1e4bc41439c6",
     "timestamp": 1790692794.993,
