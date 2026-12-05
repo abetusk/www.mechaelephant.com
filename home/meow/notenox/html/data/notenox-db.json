@@ -5762,6 +5762,24 @@
       "https://plausible.io/blog/building-open-source"
     ]
   },
+  "5ecec776-9f8e-5936-d205-597e08962d9e": {
+    "id": "5ecec776-9f8e-5936-d205-597e08962d9e",
+    "timestamp": 1796495391.271,
+    "keyword": [
+      "title:llm",
+      "llm",
+      "ai",
+      "qwen",
+      "qwen4",
+      "gpu",
+      "pi"
+    ],
+    "extra": [],
+    "note": "qwen4 installation and setup on a 12gb vram setup",
+    "link": [
+      "https://jeena.net/qwen4-35b-a3b"
+    ]
+  },
   "5ed7d8fd-b2a5-67b8-4c99-f20a5d227319": {
     "id": "5ed7d8fd-b2a5-67b8-4c99-f20a5d227319",
     "timestamp": 1773986357.518,
