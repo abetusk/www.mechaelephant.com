@@ -1920,6 +1920,24 @@
       "https://web.archive.org/web/20220302132247/https://producingoss.com/en/producingoss.html"
     ]
   },
+  "1f4b5805-4d50-43e1-cbfd-c475eb4693e1": {
+    "id": "1f4b5805-4d50-43e1-cbfd-c475eb4693e1",
+    "timestamp": 1798173875.768,
+    "keyword": [
+      "title:ai",
+      "ai",
+      "llm",
+      "open weight",
+      "open source"
+    ],
+    "extra": [],
+    "note": "Some resources around 'open weight' models and arguments for it.\n\nOne resource \"open source your traces\" (commontraces.org).",
+    "link": [
+      "https://www.jonat.li/writing/open-source-closed-model",
+      "https://www.jonat.li/writing/share-your-traces",
+      "https://commontraces.org/"
+    ]
+  },
   "1fe67cc7-7797-f384-d0f2-6fb88f700342": {
     "id": "1fe67cc7-7797-f384-d0f2-6fb88f700342",
     "timestamp": 1722666091.949,
@@ -3536,6 +3554,21 @@
       "youtube.com/watch?v=TgB-46Iosx8",
       "https://www.professionalplastics.com/professionalplastics/PLASTAZOTELD45PROPERTIES.pdf",
       "https://www.amazon.com/dp/B0958QRHVM/"
+    ]
+  },
+  "38563c75-c02f-a3ce-236f-337f889a3498": {
+    "id": "38563c75-c02f-a3ce-236f-337f889a3498",
+    "timestamp": 1798174026.194,
+    "keyword": [
+      "title:ai",
+      "ai",
+      "llm",
+      "methods"
+    ],
+    "extra": [],
+    "note": "Optimization techniques (for LLMs)",
+    "link": [
+      "https://inference-optimization.lxe.co/#techniques?category=low-level-gpu"
     ]
   },
   "3909762c-7c92-92ed-68a4-f31add520277": {
@@ -8105,6 +8138,22 @@
       "http://blog.gmarceau.qc.ca/2009/05/speed-size-and-dependability-of.html"
     ]
   },
+  "83586bde-ee7d-bc4b-e84c-68a37be78176": {
+    "id": "83586bde-ee7d-bc4b-e84c-68a37be78176",
+    "timestamp": 1798174066.571,
+    "keyword": [
+      "title:ai",
+      "ai",
+      "blog",
+      "local llm",
+      "llm"
+    ],
+    "extra": [],
+    "note": "\"Going deep on local ai\" blog",
+    "link": [
+      "https://verne.sh/"
+    ]
+  },
   "83880637-15e5-ad75-ab83-e314210f4851": {
     "id": "83880637-15e5-ad75-ab83-e314210f4851",
     "timestamp": 1645263371.495,
@@ -8213,6 +8262,24 @@
       "https://dl.acm.org/doi/10.1145/1276377.1276438",
       "https://dl.acm.org/doi/10.1145/280814.280821",
       "http://davidharmon.co/papers/esic.pdf"
+    ]
+  },
+  "84fb0cb1-3f87-b72c-925d-b2f562b8854b": {
+    "id": "84fb0cb1-3f87-b72c-925d-b2f562b8854b",
+    "timestamp": 1798173717.366,
+    "keyword": [
+      "title:ai",
+      "ai",
+      "education",
+      "books",
+      "resources",
+      "lists",
+      "hn"
+    ],
+    "extra": [],
+    "note": "Recommended books for AI (HN).",
+    "link": [
+      "https://news.ycombinator.com/item?id=50854831"
     ]
   },
   "8513c87f-3f00-8427-872f-e06969ce6c6c": {
@@ -12281,6 +12348,24 @@
       "https://whoami.wiki/blog/personal-encyclopedias"
     ]
   },
+  "c0ade14f-c718-3859-0604-b804fd2759db": {
+    "id": "c0ade14f-c718-3859-0604-b804fd2759db",
+    "timestamp": 1798173912.17,
+    "keyword": [
+      "title:ai",
+      "ai",
+      "math",
+      "mathematics",
+      "cryptography",
+      "formal methods",
+      "lean"
+    ],
+    "extra": [],
+    "note": "Anthropic's crypto-notes",
+    "link": [
+      "https://github.com/anthropics/crypto-notes"
+    ]
+  },
   "c0e682be-c04a-4d70-6d0a-6e6c8c1411e7": {
     "id": "c0e682be-c04a-4d70-6d0a-6e6c8c1411e7",
     "timestamp": 1620516330.994,
@@ -14724,6 +14809,22 @@
       "https://flower.codes/2025/10/23/onion-mirror.html"
     ]
   },
+  "e7f12744-5b4d-9b5b-770f-d24330450669": {
+    "id": "e7f12744-5b4d-9b5b-770f-d24330450669",
+    "timestamp": 1798173992.468,
+    "keyword": [
+      "title:research",
+      "research",
+      "math",
+      "animation",
+      "motion capture"
+    ],
+    "extra": [],
+    "note": "Syntec research, including Google's GNM face library\nhttps://syntec-research.github.io/GNMHead/",
+    "link": [
+      "https://syntec-research.github.io/publications/index.html"
+    ]
+  },
   "e801aebe-8ef1-dab3-8a4a-9d8f58260970": {
     "id": "e801aebe-8ef1-dab3-8a4a-9d8f58260970",
     "timestamp": 1677691822.888,
@@ -14861,6 +14962,22 @@
     "note": "svgsilh.com has some nice cc0 resources for svgs",
     "link": [
       "https://svgsilh.com/"
+    ]
+  },
+  "e9559cd9-b526-99f5-ca4a-491375e0f636": {
+    "id": "e9559cd9-b526-99f5-ca4a-491375e0f636",
+    "timestamp": 1798173943.32,
+    "keyword": [
+      "title:ai",
+      "ai",
+      "math",
+      "mathematics",
+      "methods"
+    ],
+    "extra": [],
+    "note": "Arithmetic tensor geometry, new methods discovered by ai",
+    "link": [
+      "https://en.wikipedia.org/wiki/Arithmetic_tensor_geometry"
     ]
   },
   "e970b8e6-525b-5b6f-c88d-17421e4402f1": {
