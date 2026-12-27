@@ -1,0 +1,18 @@
+{
+  "id": "5b41db17-9b8f-43c5-a210-35cc6901ef65",
+  "timestamp": 1798348955.362,
+  "keyword": [
+    "title:unix",
+    "unix",
+    "tools",
+    "linux",
+    "command line",
+    "cli"
+  ],
+  "extra": [],
+  "note": "xdotool - fake keyboard/mouse input, window management and more\n\nscrot - cli screen capture",
+  "link": [
+    "https://github.com/jordansissel/xdotool",
+    "https://en.wikipedia.org/wiki/Scrot"
+  ]
+}

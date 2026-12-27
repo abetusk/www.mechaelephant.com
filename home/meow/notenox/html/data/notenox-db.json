@@ -5563,6 +5563,24 @@
       "https://web.archive.org/web/20211109175047/https://www.digikey.com/en/articles/how-to-use-efuses-to-design-compact-short-circuit-overvoltage-and-thermal-protection-solutions"
     ]
   },
+  "5b41db17-9b8f-43c5-a210-35cc6901ef65": {
+    "id": "5b41db17-9b8f-43c5-a210-35cc6901ef65",
+    "timestamp": 1798348955.362,
+    "keyword": [
+      "title:unix",
+      "unix",
+      "tools",
+      "linux",
+      "command line",
+      "cli"
+    ],
+    "extra": [],
+    "note": "xdotool - fake keyboard/mouse input, window management and more\n\nscrot - cli screen capture",
+    "link": [
+      "https://github.com/jordansissel/xdotool",
+      "https://en.wikipedia.org/wiki/Scrot"
+    ]
+  },
   "5b749e21-979d-22c1-b813-40d289bf3aa4": {
     "id": "5b749e21-979d-22c1-b813-40d289bf3aa4",
     "timestamp": 1611688587.066,
